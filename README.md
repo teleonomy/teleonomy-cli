@@ -36,7 +36,17 @@ teleonomy delete dev     # kept for 7 days; teleonomy undelete dev brings it bac
 
 Each [release](https://github.com/teleonomy/teleonomy-cli/releases) holds one binary per platform, `teleonomy-<os>-<arch>`, and `checksums.txt` with their SHA-256 sums. The install command checks the sum for you.
 
-This repository holds the releases. The source code is not public yet.
+## Build from source
+
+With Go:
+
+```sh
+git clone https://github.com/teleonomy/teleonomy-cli
+cd teleonomy-cli
+go build ./cmd/teleonomy
+```
+
+Licensed under [Apache-2.0](LICENSE).
 
 ## Help
 
